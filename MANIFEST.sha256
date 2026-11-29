@@ -1,3 +1,8 @@
+e256f01188af527e4d06d21d06fbf785ae9c50d4b328bf03cbe0ba7f0aa4228f  design/standard/lib/addon-fit/0.11.0/LICENSE
+ba3ea256ce0620a0992a197d6c9baea64823fc93d8da07a9e366ca9943c18527  design/standard/lib/addon-fit/0.11.0/lib/addon-fit.js
+5ecd1deb6b38d78edbf95c62aeaccc16aaea9092ca7fa9eb78e6b535d8593a67  design/standard/lib/addon-fit/0.11.0/lib/addon-fit.js.map
+2d87e1bddc73be9111de8beee5370c3bb7aac9c94e18e6f245f02ca741ef1769  design/standard/lib/addon-fit/0.11.0/lib/addon-fit.mjs
+aa6780e7bd0ab43236bec1dc6f526b33b3cbc8f09ddf0e58df61359568793fa4  design/standard/lib/addon-fit/0.11.0/lib/addon-fit.mjs.map
 d6239afa918961b465b07bf7411cbe34ff6685854f58553db7966f4881a0211f  design/standard/lib/codicons/0.0.36/LICENSE
 9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b  design/standard/lib/codicons/0.0.36/LICENSE-CODE
 f87bf74cabda7929e782ce83a90efa66367fbbe4870798028bfd75591ed87f1f  design/standard/lib/codicons/0.0.36/dist/codicon.css
@@ -6,6 +11,12 @@ f87bf74cabda7929e782ce83a90efa66367fbbe4870798028bfd75591ed87f1f  design/standar
 80aedbf2837db6da4b107c5004cc3a4c423481273746f6660e023cb6490fac9c  design/standard/lib/codicons/0.0.36/dist/codicon.svg
 360527575395ad70f940eff1e43eb7c2ec64f4e69f89dc5861b73420d2a578f0  design/standard/lib/codicons/0.0.36/dist/codicon.ttf
 665e6c1eea8e5b1bcea9efea1c921c3b86b65d02a9adcaaf57cd955b9bec2810  design/standard/lib/codicons/0.0.36/dist/codiconsLibrary.ts
+5446db1e43fe52faf3faab7e9959fe3762ac11bdc61c0945934c498affd52d73  design/standard/lib/exp-collab/1.0.0/LICENSE-lib0
+5446db1e43fe52faf3faab7e9959fe3762ac11bdc61c0945934c498affd52d73  design/standard/lib/exp-collab/1.0.0/LICENSE-y-monaco
+5446db1e43fe52faf3faab7e9959fe3762ac11bdc61c0945934c498affd52d73  design/standard/lib/exp-collab/1.0.0/LICENSE-y-protocols
+752dd3cbd71dfae89585856e920ba6317a915651715390d989d1c089183eddc7  design/standard/lib/exp-collab/1.0.0/LICENSE-y-websocket
+341baa53605ed85d6f95782322854cca56c655ebc7fd4712649b8e7afc6020ff  design/standard/lib/exp-collab/1.0.0/LICENSE-yjs
+26cd55fcf3d0aa40a8fa5baa8a78cb1186dae9b59a10ba57d11922ab3348b622  design/standard/lib/exp-collab/1.0.0/exp-collab.js
 33e4ff1a06ef62ba21788ea162564ee8165269a24a9ce6ef301837447eab0ac6  design/standard/lib/monaco-editor/0.57.0/LICENSE
 790537262fc78a764e121e6b92b959bcd3f5c310b47d9d9b9e92e17fe0af5336  design/standard/lib/monaco-editor/0.57.0/ThirdPartyNotices.txt
 80e43a53268d6a4c632ff9985bee1e7d0c6910cceadde464aa234bf36d0a6737  design/standard/lib/monaco-editor/0.57.0/min/vs/abap-D-t0cyap.js
@@ -159,3 +170,9 @@ a78cd1721fdbbea44c8fc84788613dc3575e75d9c3553ac089909d2ba48c1006  design/standar
 7c7ff73e77f886e64f88fef77dbc31091677f81f53c98bc039d76e8f5b54dc47  design/standard/lib/monaco-editor/0.57.0/min/vs/workers-BeMslOxK.js
 1170a5a6e179a20962d17e6c736dd66aaf8eb1aab41a15ebf4bade40c5be8a45  design/standard/lib/monaco-editor/0.57.0/min/vs/xml-DHCggo_L.js
 ffc2b36910e71fdbf72f551ae60e1b754987f6949a04ce0364c1fd40a85b3468  design/standard/lib/monaco-editor/0.57.0/min/vs/yaml-C-RIivnc.js
+b569f629d00f2626a8100df2a1798210535621e42164dfd426a6fe5aac7b0ccd  design/standard/lib/xterm/6.0.0/LICENSE
+854a7c0fb70e8b1a083c16797ab827299fb18744f5ad34f227b48337e33293c6  design/standard/lib/xterm/6.0.0/css/xterm.css
+14903579ff54664cd72f8e8699e6961a6272c21863ec1c3b118cdc8af5d4a972  design/standard/lib/xterm/6.0.0/lib/xterm.js
+6c613487b7ef7d826c8855da40b17ce5e2cb0c94069bc18a64f6e7e849a6e9d1  design/standard/lib/xterm/6.0.0/lib/xterm.js.map
+b336ec65a086c056d4804b3d4c2347da5663d3f23c3f25be866467bd8857ad59  design/standard/lib/xterm/6.0.0/lib/xterm.mjs
+b6576e045fef7c38a519b6714de9872fdfbc8d691f6b1261815696839dcab0a7  design/standard/lib/xterm/6.0.0/lib/xterm.mjs.map

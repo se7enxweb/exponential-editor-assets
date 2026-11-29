@@ -13,6 +13,16 @@ Each library is the unchanged npm release named below, checked against the SHA-2
    Path: design/standard/lib/codicons/0.0.36/ (LICENSE and LICENSE-CODE there in full)
    Attribution (CC-BY-4.0): the codicon icons are by Microsoft Corporation, https://github.com/microsoft/vscode-codicons
 
+3. xterm.js 6.0.0 (npm @xterm/xterm, lib/ and css/) and its fit addon 0.11.0 (npm @xterm/addon-fit, lib/)
+   License: MIT. Tarball SHA-256: 908e66e04af6c8dc6b00dd3b54de088e2e81e5ed866284fd6c2fb3c2d1c7a3f6 and
+   26003b4517a132b64e4ff228fd88a5fda3fff5e606c76093f6dcff772e9ecec0
+   Path: design/standard/lib/xterm/6.0.0/, design/standard/lib/addon-fit/0.11.0/ (LICENSE there in full)
+
+4. exp-collab.js 1.0.0: a bundle built by build/collab/build.sh (esbuild 0.28.2) of
+   Yjs 13.6.33, y-websocket 3.1.0, y-monaco 0.1.6, y-protocols 1.0.7, lib0 0.2.120 (npm, pinned in
+   build/collab/package.json and package-lock.json). License: MIT for each. Path:
+   design/standard/lib/exp-collab/1.0.0/ (LICENSE-<package> there in full). Copyright Kevin Jahns and contributors.
+
 ------------------------------------------------------------------------
 Monaco Editor LICENSE:
 The MIT License (MIT)
@@ -457,3 +467,53 @@ codicons LICENSE-CODE:
     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
+
+------------------------------------------------------------------------
+xterm.js LICENSE:
+Copyright (c) 2017-2019, The xterm.js authors (https://github.com/xtermjs/xterm.js)
+Copyright (c) 2014-2016, SourceLair Private Company (https://www.sourcelair.com)
+Copyright (c) 2012-2013, Christopher Jeffrey (https://github.com/chjj/)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+------------------------------------------------------------------------
+Yjs LICENSE:
+The MIT License (MIT)
+
+Copyright (c) 2023
+  - Kevin Jahns <kevin.jahns@protonmail.com>.
+  - Chair of Computer Science 5 (Databases & Information Systems), RWTH Aachen University, Germany
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

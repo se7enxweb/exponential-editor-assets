@@ -19,6 +19,18 @@
                 <copyright>Copyright (c) Microsoft Corporation</copyright>
                 <version>0.0.36</version>
             </uses>
+            <uses>
+                <name>xterm.js (with the fit addon)</name>
+                <license>MIT License</license>
+                <copyright>Copyright (c) 2017-2025 The xterm.js authors</copyright>
+                <version>6.0.0</version>
+            </uses>
+            <uses>
+                <name>Yjs, y-websocket, y-monaco, y-protocols, lib0 (bundled as exp-collab.js)</name>
+                <license>MIT License</license>
+                <copyright>Copyright (c) Kevin Jahns and contributors</copyright>
+                <version>13.6.33</version>
+            </uses>
         </software>
     </metadata>
 </software>
