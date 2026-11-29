@@ -1,8 +1,8 @@
 {
     "name": "se7enxweb/exponential-editor-assets",
-    "description": "The browser libraries of Exponential Code (Monaco editor, codicons), pinned and checksummed, as an Exponential extension.",
+    "description": "The browser libraries of Exponential Code (Monaco Editor, codicons, xterm.js, Yjs, CodeMirror 6), pinned and checksummed, as an Exponential extension.",
     "type": "ezpublish-legacy-extension",
-    "keywords": [ "exponential", "exponential-extension", "editor", "monaco", "codicons" ],
+    "keywords": [ "exponential", "exponential-extension", "editor", "monaco", "codicons", "xterm", "yjs", "codemirror" ],
     "homepage": "https://github.com/se7enxweb/exponential-editor-assets",
     "license": [ "MIT", "CC-BY-4.0" ],
     "authors": [
