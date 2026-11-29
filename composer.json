@@ -1,0 +1,23 @@
+{
+    "name": "se7enxweb/exponential-editor-assets",
+    "description": "The browser libraries of Exponential Code (Monaco editor, codicons), pinned and checksummed, as an Exponential extension.",
+    "type": "ezpublish-legacy-extension",
+    "keywords": [ "exponential", "exponential-extension", "editor", "monaco", "codicons" ],
+    "homepage": "https://github.com/se7enxweb/exponential-editor-assets",
+    "license": [ "MIT", "CC-BY-4.0" ],
+    "authors": [
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "require": {
+        "se7enxweb/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "ezpublish-legacy-extension-name": "exponential_editor_assets",
+        "installer-name": "exponential_editor_assets"
+    }
+}
