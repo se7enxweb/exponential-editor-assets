@@ -11,6 +11,12 @@ f87bf74cabda7929e782ce83a90efa66367fbbe4870798028bfd75591ed87f1f  design/standar
 80aedbf2837db6da4b107c5004cc3a4c423481273746f6660e023cb6490fac9c  design/standard/lib/codicons/0.0.36/dist/codicon.svg
 360527575395ad70f940eff1e43eb7c2ec64f4e69f89dc5861b73420d2a578f0  design/standard/lib/codicons/0.0.36/dist/codicon.ttf
 665e6c1eea8e5b1bcea9efea1c921c3b86b65d02a9adcaaf57cd955b9bec2810  design/standard/lib/codicons/0.0.36/dist/codiconsLibrary.ts
+05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07  design/standard/lib/exp-cm6/1.0.0/LICENSE-_codemirror_language
+05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07  design/standard/lib/exp-cm6/1.0.0/LICENSE-_codemirror_state
+05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07  design/standard/lib/exp-cm6/1.0.0/LICENSE-_codemirror_view
+568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba  design/standard/lib/exp-cm6/1.0.0/LICENSE-_lezer_common
+05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07  design/standard/lib/exp-cm6/1.0.0/LICENSE-codemirror
+f4f3c4cccd996bdbddad0c706cbc9394474696b5bbacf6f0c9b7421eb934405f  design/standard/lib/exp-cm6/1.0.0/exp-cm6.js
 5446db1e43fe52faf3faab7e9959fe3762ac11bdc61c0945934c498affd52d73  design/standard/lib/exp-collab/1.0.0/LICENSE-lib0
 5446db1e43fe52faf3faab7e9959fe3762ac11bdc61c0945934c498affd52d73  design/standard/lib/exp-collab/1.0.0/LICENSE-y-monaco
 5446db1e43fe52faf3faab7e9959fe3762ac11bdc61c0945934c498affd52d73  design/standard/lib/exp-collab/1.0.0/LICENSE-y-protocols
