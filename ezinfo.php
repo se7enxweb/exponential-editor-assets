@@ -11,7 +11,7 @@ class exponential_editor_assetsInfo
     {
         return array(
             'Name'      => '<a href="https://github.com/se7enxweb/exponential-editor-assets">Exponential editor assets: the browser libraries of Exponential Code</a>',
-            'Version'   => "0.0.0.1",
+            'Version'   => "0.0.0.2",
             'Copyright' => 'Copyright &copy; 1998 - 2026 Exponential Foundation and 7x; the libraries: their authors',
             'License'   => "MIT License (the libraries), CC-BY-4.0 (the codicon icons)",
             'Info_url'  => 'https://github.com/se7enxweb/exponential-editor-assets',
