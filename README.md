@@ -10,3 +10,5 @@ packages: `exp-collab.js` (Yjs, y-websocket, y-monaco) and `exp-cm6.js` (CodeMir
 - Files: `design/standard/lib/<library>/<version>/`.
 - Licenses: MIT (Monaco Editor, codicons code, xterm.js, Yjs and its packages, CodeMirror 6), CC-BY-4.0 (codicon
   icons); the full texts are in `THIRD_PARTY_LICENSES.txt`.
+
+**Official status:** Officially Supported for Exponential 6.

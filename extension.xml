@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>Exponential editor assets</name>
-        <version>0.0.0.2</version>
+        <version>0.0.0.3</version>
+        <status>supported</status>
         <copyright>Copyright (C) 1998 - 2026 Exponential Foundation and 7x</copyright>
         <license>MIT License (the libraries), CC-BY-4.0 (the codicon icons)</license>
         <info_url>https://github.com/se7enxweb/exponential-editor-assets</info_url>
